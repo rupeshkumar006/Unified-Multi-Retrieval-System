@@ -123,3 +123,10 @@ OLLAMA_OPTIONS = {
 # Derived dynamic context character budget limit (approx. 4 characters per token)
 MAX_CONTEXT_CHARACTERS = OLLAMA_OPTIONS["num_ctx"] * 4
 
+
+# Phase II: EvidenceGuard verification (not yet connected to the answer flow;
+# integration into llm_manager.py is planned for the 2nd review)
+EVIDENCEGUARD_MODEL_PATH = BASE_DIR / "evidenceguard" / "models" / "evidenceguard"
+VERIFICATION_ALPHA = 0.05          # risk level: 0.01 strict, 0.05 normal, 0.10 relaxed
+VERIFICATION_TOP_K_EVIDENCE = 3    # evidence sentences per claim
+USE_LEGACY_VALIDATOR = True        # keep the Phase I ResponseValidator until integration

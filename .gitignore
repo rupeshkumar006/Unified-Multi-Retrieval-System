@@ -54,3 +54,8 @@ reports/
 
 # Environment variables
 .env
+
+# Phase II: EvidenceGuard datasets and trained weights (too large for GitHub)
+evidenceguard/datasets/
+evidenceguard/models/
+# Results (metrics, tables, charts) ARE committed for the reviews.
